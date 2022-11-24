@@ -22,5 +22,5 @@ This page is a list of all the spells currently in Wizardry Golems, along with t
 
 | #   | Icon | Name                       | Tier       | Element    | Type       | Mana      | Continuous? | Wizards? | Dispensers? |
 |-----|------|----------------------------|------------|------------|------------|-----------|-------------|----------|-------------|
-| 1 | ![](https://github.com/WinDanesz/WizardyGolems/blob/1.12.2/src/main/resources/assets/wizardrygolems/textures/spells/fire_golemancy.png) | [[Fire Golemancy]] | Advanced | Fire | Minion | 50 | No | Yes | Yes|
-| 2 | ![](https://github.com/WinDanesz/WizardyGolems/blob/1.12.2/src/main/resources/assets/wizardrygolems/textures/spells/earth_golemancy.png) | [[Earth Golemancy]] | Advanced | Earth | Minion | 50 | No | Yes | Yes|
+| 1 | ![](https://github.com/WinDanesz/WizardryGolems/blob/1.12.2/src/main/resources/assets/wizardrygolems/textures/spells/fire_golemancy.png) | [[Fire Golemancy]] | Advanced | Fire | Minion | 50 | No | Yes | Yes|
+| 2 | ![](https://github.com/WinDanesz/WizardryGolems/blob/1.12.2/src/main/resources/assets/wizardrygolems/textures/spells/earth_golemancy.png) | [[Earth Golemancy]] | Advanced | Earth | Minion | 50 | No | Yes | Yes|

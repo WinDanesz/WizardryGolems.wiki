@@ -1,5 +1,5 @@
 A spell added by Wizardry Golems
-| Earth Golemancy |![](https://github.com/WinDanesz/WizardyGolems/blob/1.12.2/src/main/resources/assets/wizardrygolems/textures/spells/earth_golemancy.png)|
+| Earth Golemancy |![](https://github.com/WinDanesz/WizardryGolems/blob/1.12.2/src/main/resources/assets/wizardrygolems/textures/spells/earth_golemancy.png)|
 |---|---|
 | Tier | Advanced |
 | Element | Earth |
